@@ -1,0 +1,8 @@
+## Interface: 11509, 16001, 20506
+## Title: LayerSeen
+## Notes: Remembers the layers you stood on in each zone and tells you, after every layer move, if the layer is new or one you already saw. /lseen
+## Version: 0.1.0
+## Author: Colombus806
+## SavedVariables: LayerSeenDB
+
+LayerSeen.lua
